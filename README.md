@@ -1,5 +1,7 @@
 # Árvore Genealógica das Profissões
 
+<img src="./Árvore genealógica de profissões.jpg" height="400" alt="Equipe de apresentação do Mundo SENAI">
+
 ## 1. Apresentação
 
 O projeto consiste no desenvolvimento de uma árvore genealógica que relaciona os integrantes de uma família às suas respectivas profissões e ocupações.
