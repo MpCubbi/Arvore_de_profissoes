@@ -1,6 +1,6 @@
 # Árvore Genealógica das Profissões
 
-<img src="./Árvore genealógica de profissões.jpg" height="400" alt="Equipe de apresentação do Mundo SENAI">
+<img src="./arvore-genealogica-de-profissoes.png" height="400" alt="Árvore genealógica de profissões">
 
 ## 1. Apresentação
 
